@@ -1,5 +1,29 @@
 {
-  "devDependencies": {
-    "typescript": "^5.9.3"
-  }
+	"name": "@grey-ts/template",
+	"version": "0.1.0",
+	"author": "Okka",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/OkkaOk/grey-ts-template.git"
+	},
+	"bugs": {
+		"url": "https://github.com/OkkaOk/grey-ts-template/issues"
+	},
+	"description": "A template to begin writing code for GreyHack in TypeScript",
+	"homepage": "https://github.com/OkkaOk/grey-ts-template#readme",
+	"keywords": [
+		"greyhack",
+		"greyscript",
+		"transpiler"
+	],
+	"license": "MIT",
+	"scripts": {
+		"build": "npx greyts transpile",
+		"push": "npx greybel-js build",
+		"build:push": "npm run build && npm run push"
+	},
+	"dependencies": {
+		"@grey-ts/types": ">0",
+		"@grey-ts/transpiler": ">0"
+	}
 }

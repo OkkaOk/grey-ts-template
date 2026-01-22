@@ -1,16 +1,13 @@
 {
   // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
-    // File Layout
-    // "rootDir": "./src",
-	
     "types": ["@grey-ts/types"],
 	"noLib": true,
 
     // Stricter Typechecking Options
     "strict": true,
     // "noUncheckedIndexedAccess": true,
-    // "exactOptionalPropertyTypes": true,
+    "exactOptionalPropertyTypes": true,
 
     // Style Options
     "noImplicitReturns": true,
@@ -22,6 +19,9 @@
 
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
+	"verbatimModuleSyntax": true,
+	"noEmit": true,
+	"allowArbitraryExtensions": true,
     "skipLibCheck": false,
   }
 }

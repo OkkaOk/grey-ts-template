@@ -18,12 +18,10 @@
 	],
 	"license": "MIT",
 	"scripts": {
-		"build": "npx greyts transpile",
-		"push": "npx greybel-js build",
-		"build:push": "npm run build && npm run push"
+		"transpile": "greyts transpile"
 	},
 	"dependencies": {
-		"@grey-ts/types": ">0",
-		"@grey-ts/transpiler": ">0"
+		"@grey-ts/types": "*",
+		"@grey-ts/transpiler": "*"
 	}
 }

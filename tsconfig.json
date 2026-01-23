@@ -4,6 +4,9 @@
     "types": ["@grey-ts/types"],
 	"noLib": true,
 
+	"module": "preserve",
+	"moduleResolution": "bundler",
+
     // Stricter Typechecking Options
     "strict": true,
     // "noUncheckedIndexedAccess": true,

@@ -11,12 +11,10 @@
     },
   },
   "packages": {
-    "@grey-ts/transpiler": ["@grey-ts/transpiler@0.1.0", "", { "dependencies": { "@grey-ts/types": "https://github.com/OkkaOk/grey-ts-types" }, "peerDependencies": { "typescript": "^5" }, "bin": { "greyts": "dist/index.js" } }, "sha512-r9G+idastO+F97fdCNjyBOw0Qm64Hp73pPawyip9y1ewsOyN2GoGHwlmSGYtnqGHJePuXXT6Gn7oa2srzJQiwA=="],
+    "@grey-ts/transpiler": ["@grey-ts/transpiler@0.2.0", "", { "dependencies": { "@grey-ts/types": "^1.3.0" }, "peerDependencies": { "typescript": "^5" }, "bin": { "greyts": "dist/index.js" } }, "sha512-7pB/IfBTiiHfu9KDJy/exeLK/0bLvuUObJG9266DB33p2dSlhkt1RsELCJHDZ//vqmsXUM5QH05sZmYuv+xvNg=="],
 
-    "@grey-ts/types": ["@grey-ts/types@1.3.0", "", {}, "sha512-onHGwMOFoPbqcDGGFQDuGlcwaL+xnwNbSkmWyt/wDNrl7kdzk2zBhWrRIKTqJrevSuRdKqRkOkmIgVyJ6VmnYQ=="],
+    "@grey-ts/types": ["@grey-ts/types@1.4.0", "", {}, "sha512-D/931Z+Jsou5+O/bfI1fc1MK7hYrc8Fa2x/s4u+u+FSJYbYXRseXy3/ohtj1YXJ12oCOjBCeB3OsatoiIsf4nQ=="],
 
     "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
-
-    "@grey-ts/transpiler/@grey-ts/types": ["@grey-ts/types@github:OkkaOk/grey-ts-types#208e32f", {}, "OkkaOk-grey-ts-types-208e32f"],
   }
 }

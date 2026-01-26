@@ -21,7 +21,7 @@
 		"transpile": "greyts transpile"
 	},
 	"dependencies": {
-		"@grey-ts/types": "^1.4.0",
-		"@grey-ts/transpiler": "^0.2.0"
+		"@grey-ts/types": "^2.0.1",
+		"@grey-ts/transpiler": "^1.1.2"
 	}
 }

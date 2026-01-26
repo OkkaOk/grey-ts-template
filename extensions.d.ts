@@ -17,3 +17,7 @@ interface Array<T> {
 interface Function {
 
 }
+
+interface ClassIDMap {
+	
+}

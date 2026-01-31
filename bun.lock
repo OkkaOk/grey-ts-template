@@ -11,9 +11,9 @@
     },
   },
   "packages": {
-    "@grey-ts/transpiler": ["@grey-ts/transpiler@1.1.2", "", { "dependencies": { "@grey-ts/types": "^2.0.1" }, "peerDependencies": { "typescript": "^5" }, "bin": { "greyts": "dist/index.js" } }, "sha512-4mx8XhxkNMZcZIs2ytVjrnFmesFCzWEAR3jLKThtqXfO2oGMnDsJV0zZcK+FQA7rzjVA5G6/cyQ8VI+3by27sw=="],
+    "@grey-ts/transpiler": ["@grey-ts/transpiler@1.4.0", "", { "dependencies": { "@grey-ts/types": "^2.2.0" }, "peerDependencies": { "typescript": "^5" }, "bin": { "greyts": "dist/index.js" } }, "sha512-3r5DDK6V5sdlR0B7XB7rGFUJIq8XtfUal8WDLxRmA0OEjJ3LC+v7o4frvspeY7IpdDe4Fixv6Zedb8O78XFXxA=="],
 
-    "@grey-ts/types": ["@grey-ts/types@2.0.1", "", {}, "sha512-EeX8DuDN8II/IT0XPldCZ6D0D0xJ1ogGewfBWoH5mOuPpfGwLjE/1qg9de4cjQbjPq4CN4d1/vTJLXlDo7czCA=="],
+    "@grey-ts/types": ["@grey-ts/types@2.2.0", "", {}, "sha512-ObFMIYTV/OGvgDL93QxCp6ZIYg4454TNA5jqcZJ5cky34AqMbh9c/45tL+MxtYcdH6DxLJ/zjLkdtCJtk22Rew=="],
 
     "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
   }

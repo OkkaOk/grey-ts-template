@@ -1,3 +1,3 @@
 const shell = getShell();
 
-print(`My local IP is ${shell.hostComputer.localIp}`);
+console.log(`My local IP is ${shell.hostComputer.localIp}`);
